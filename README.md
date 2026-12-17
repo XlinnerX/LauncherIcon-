@@ -14,3 +14,5 @@ Requires Windows (x64) and the **.NET SDK**.
 
 ```bash
 dotnet publish -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -p:DebugType=None -p:DebugSymbols=false -o ./publish
+
+portwatch-verify-9lfo5fgqdk3n
