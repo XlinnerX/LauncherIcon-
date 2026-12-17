@@ -1,5 +1,7 @@
 # LauncherIcon
 
+![LauncherIcon Banner](Assets/banner.png)
+
 A lightweight Windows utility (C# / WinForms) to quickly replace an `.exe` file's icon. Built to save time after launcher updates reset the icon back to default.
 
 ## Features
