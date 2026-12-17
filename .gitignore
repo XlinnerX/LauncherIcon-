@@ -1,0 +1,31 @@
+## Ignore Visual Studio / IDE temporary files and build results
+.vs/
+.vscode/
+.idea/
+
+## User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Build & Publish results
+[Bb]in/
+[Oo]bj/
+publish/
+publish-ligero/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Ll]og/
+[Ll]ogs/
+
+## Executables & Debug symbols
+*.exe
+*.pdb
+*.bak
